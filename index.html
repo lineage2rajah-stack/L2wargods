@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L2 WarGods - High Five Retail</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* GENERAL */
+*{margin:0; padding:0; box-sizing:border-box;}
+body{font-family:'Orbitron', sans-serif; background:#0a0a0a; color:#fff;}
+header{background:#000; display:flex; justify-content:space-between; align-items:center; padding:15px 50px; border-bottom:2px solid gold; position:fixed; width:100%; z-index:100;}
+header h1{font-family:'Cinzel', serif; color:gold; font-size:30px; text-shadow:0 0 10px #d4af37;}
+nav a{color:white; margin-left:20px; text-decoration:none; font-weight:bold; transition:0.3s;}
+nav a:hover{color:gold;}
+
+/* HERO */
+.hero{
+    height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;
+    background: linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.25)), url('images/background.jpg') center/cover no-repeat;
+    position:relative;
+}
+.hero img{max-width:180px; margin-bottom:20px;}
+.hero h2{
+    font-family:'Cinzel', serif; font-size:64px; color:#d4af37; letter-spacing:3px; text-transform:uppercase;
+    text-shadow: 0 0 10px rgba(212,175,55,0.7),0 0 20px rgba(212,175,55,0.4),0 0 40px rgba(0,0,0,0.8);
+}
+.hero p{margin-top:15px; font-size:22px; letter-spacing:2px; color:#eeeeee; text-shadow: 0 0 10px rgba(0,0,0,0.8);}
+.btn{display:inline-block; margin:20px 10px; padding:15px 40px; background:linear-gradient(45deg,#c8a400,#ffd700);
+color:black; font-weight:bold; text-decoration:none; border-radius:4px; letter-spacing:1px; transition:0.3s; box-shadow:0 0 15px rgba(255,215,0,0.6);}
+.btn:hover{transform:scale(1.08); box-shadow:0 0 25px rgba(255,215,0,0.9);}
+
+/* SECTIONS */
+section{padding:80px 10%; text-align:center;}
+section h3{font-family:'Cinzel', serif; font-size:32px; color:gold; margin-bottom:40px; text-shadow:0 0 10px rgba(212,175,55,0.5);}
+.info-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:25px;}
+.card{background:#1a1a1a; padding:25px; border:1px solid #333; border-radius:8px; transition:0.3s;}
+.card:hover{border-color:gold; transform:translateY(-5px);}
+.card h4{color:gold; margin-bottom:15px; font-family:'Cinzel', serif;}
+
+/* SLIDESHOW */
+.slideshow-container{
+    position: relative;
+    max-width: 100%;
+    margin: auto;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #111;
+    height: 400px; /* FIX: ensure container height */
+}
+.slideshow-container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    border-radius: 10px;
+    transition: opacity 1s ease;
+}
+.slideshow-container img.active{
+    opacity: 1;
+}
+
+/* FOOTER */
+footer{background:#000; text-align:center; padding:25px; border-top:1px solid gold; font-size:13px;}
+.status{margin-top:10px; font-size:18px; font-weight:bold; color:#0f0; text-shadow:0 0 8px #0f0;}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>L2 WarGods</h1>
+    <nav>
+        <a href="#info">Server Info</a>
+        <a href="#features">Features</a>
+        <a href="#downloads">Download</a>
+        <a href="https://discord.gg/G4CsD5N7MP" target="_blank">Discord</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <img src="images/logo.png" alt="Server Logo">
+    <h2>High Five • True Retail</h2>
+    <p>No Pay-to-Win • Pure Grind • Party & Skill</p>
+    <a href="#downloads" class="btn">DOWNLOAD CLIENTS</a>
+    <a href="https://discord.gg/G4CsD5N7MP" target="_blank" class="btn">JOIN DISCORD</a>
+</div>
+
+<section id="info">
+    <h3>Server Information</h3>
+    <div class="info-grid">
+        <div class="card"><h4>Core Settings</h4><p>Mid Rate Server</p><p>x5 XP Balanced</p><p>Max Enchant +16</p><p>No Donate Items</p></div>
+        <div class="card"><h4>Gameplay</h4><p>Classic Retail Economy</p><p>Party-Based Leveling</p><p>Fresh Start</p><p>Active Admins</p></div>
+        <div class="card"><h4>Vision</h4><p>Long-Term Stable Server</p><p>Friendly Community</p><p>No Admin Abuse</p><p>Fair Gameplay</p></div>
+    </div>
+</section>
+
+<section id="features">
+    <h3>Commands & Features</h3>
+    <div class="info-grid">
+        <div class="card"><h4>.panel</h4><p>Boss Status</p><p>Change Password</p><p>Visual System</p><p>Change Language</p></div>
+        <div class="card"><h4>.play</h4><p>Enable Auto Attack</p></div>
+        <div class="card"><h4>.offlineplay</h4><p>Offline Farming</p><p>Premium Only</p></div>
+    </div>
+</section>
+
+<section id="downloads">
+    <h3>Downloads</h3>
+    <a href="https://drive.google.com/file/d/120_OW8leTcZHN5hCwZ4XXiOi4iaegqFx/view?usp=sharing" target="_blank" class="btn">Original Client</a>
+    <a href="https://drive.google.com/file/d/12RsZYtnCmTmYDtxzZ-K9KGd08-1AzjsP/view?usp=sharing" target="_blank" class="btn">Essence Interface</a>
+</section>
+
+<section id="slideshow">
+    <h3>Gallery / Screenshots</h3>
+    <div class="slideshow-container">
+        <img src="images/slide1.jpg" alt="Slide 1" class="active">
+        <img src="images/slide2.jpg" alt="Slide 2">
+        <img src="images/slide3.jpg" alt="Slide 3">
+        <img src="images/slide4.jpg" alt="Slide 4">
+        <img src="images/slide5.jpg" alt="Slide 5">
+    </div>
+</section>
+
+<section id="status">
+    <h3>Server Online Status</h3>
+    <p class="status">ONLINE ✅</p>
+</section>
+
+<footer>
+    © 2026 L2 WarGods - High Five Retail Server | All Rights Reserved
+</footer>
+
+<script>
+// Fade slideshow
+const slides = document.querySelectorAll('.slideshow-container img');
+let current = 0;
+function nextSlide(){
+    slides[current].classList.remove('active');
+    current = (current+1) % slides.length;
+    slides[current].classList.add('active');
+}
+setInterval(nextSlide,4000);
+</script>
+
+</body>
+</html>
